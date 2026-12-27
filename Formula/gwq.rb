@@ -5,21 +5,21 @@
 class Gwq < Formula
   desc "Git Worktree Manager for efficient worktree operations"
   homepage "https://github.com/d-kuro/gwq"
-  version "0.2.0"
+  version "0.2.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/d-kuro/gwq/releases/download/v0.2.0/gwq_Darwin_x86_64.tar.gz"
-      sha256 "d50c3aed86dab57625ac7d680181b5084da3901bec07c178ea4df1ee0674ac3a"
+      url "https://github.com/d-kuro/gwq/releases/download/v0.2.1/gwq_Darwin_x86_64.tar.gz"
+      sha256 "c4fa4026324b5caea06a9a78f48f930c564c4089d87f94e02acb62b1099c9927"
 
       define_method(:install) do
         bin.install "gwq"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/d-kuro/gwq/releases/download/v0.2.0/gwq_Darwin_arm64.tar.gz"
-      sha256 "d4ba0f008c63a08989dbdaac0b986baefc8e98b519124bafc676cf1826b9a348"
+      url "https://github.com/d-kuro/gwq/releases/download/v0.2.1/gwq_Darwin_arm64.tar.gz"
+      sha256 "0bb1d0e7655de92d41444c41a05c1e0fd423687641aa4f2982753719fbeda1f2"
 
       define_method(:install) do
         bin.install "gwq"
@@ -29,15 +29,15 @@ class Gwq < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/d-kuro/gwq/releases/download/v0.2.0/gwq_Linux_x86_64.tar.gz"
-      sha256 "6a971fc8f3b42980f9cd8aef4c04b15c0ee6500547312900a96a51d3ad990de5"
+      url "https://github.com/d-kuro/gwq/releases/download/v0.2.1/gwq_Linux_x86_64.tar.gz"
+      sha256 "df0a07d40b58c478c582a3da71169f1aab02d684364abd87f6d6c6ae998abdbe"
       define_method(:install) do
         bin.install "gwq"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/d-kuro/gwq/releases/download/v0.2.0/gwq_Linux_arm64.tar.gz"
-      sha256 "099efab02df487f85e51e55a39ed08d8764e00dfc3235cb439173b1913bf7b8c"
+      url "https://github.com/d-kuro/gwq/releases/download/v0.2.1/gwq_Linux_arm64.tar.gz"
+      sha256 "b78d2f5ad3344b47d3c6c72bcbbb130c17a33203e81d31f204919bb9760abdd7"
       define_method(:install) do
         bin.install "gwq"
       end
